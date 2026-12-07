@@ -23,7 +23,7 @@ int main()
     w3.display();
 
 
-    // ITEM 11 - Self-assignment
+    // ITEM 11 - Self-assignment copy-and-swap
     std::cout << "\n===== ITEM 11 =====\n";
 
     Widget w4(100);

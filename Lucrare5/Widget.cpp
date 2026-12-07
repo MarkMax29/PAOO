@@ -15,7 +15,7 @@ Widget::Widget(const Widget& other): val(new int(*other.val))
     std::cout << "Widget copy constructor\n";
 }
 
-// Copy assignment
+// Copy assignment -item10
 Widget& Widget::operator=(const Widget& other)
 {
     std::cout << "Widget copy assignment\n";

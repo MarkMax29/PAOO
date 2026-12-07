@@ -5,8 +5,7 @@
 #include <memory>
 #include <utility>
 
-ResourceManager::ResourceManager(const std::string& name)
-    : resource_(std::make_unique<Resource>(name))
+ResourceManager::ResourceManager(const std::string& name): resource_(std::make_unique<Resource>(name))
 {
     std::cout << "ResourceManager created\n";
 }

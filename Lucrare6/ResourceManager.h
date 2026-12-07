@@ -14,6 +14,7 @@ private:
 public:
     explicit ResourceManager(const std::string& name);
 
+    //interzicem copierea dar permitem mutarea
     ResourceManager(const ResourceManager&) = delete;
     ResourceManager& operator=(const ResourceManager&) = delete;
 

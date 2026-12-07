@@ -1,0 +1,3 @@
+/home/user/Public/PAOO/Lucrare7/build/CMakeFiles/Lab7.dir
+/home/user/Public/PAOO/Lucrare7/build/CMakeFiles/edit_cache.dir
+/home/user/Public/PAOO/Lucrare7/build/CMakeFiles/rebuild_cache.dir

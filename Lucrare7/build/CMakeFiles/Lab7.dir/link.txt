@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Lab7.dir/main.cpp.o CMakeFiles/Lab7.dir/Rectangle.cpp.o CMakeFiles/Lab7.dir/Triangle.cpp.o CMakeFiles/Lab7.dir/Drawing.cpp.o -o Lab7 

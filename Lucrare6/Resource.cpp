@@ -3,8 +3,7 @@
 
 #include <iostream>
 
-Resource::Resource(const std::string& name)
-    : name_(name)
+Resource::Resource(const std::string& name): name_(name)
 {
     std::cout << "Resource created: " << name_ << '\n';
 }
